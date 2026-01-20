@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Example</title>
+  
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css " rel="stylesheet">
+</head>
+<body>
+    <h1>Basic Calculator Display</h1>
+ <div class="box" id="output"></div>
+<div class="box" id="output2"></div>
+<div class="box" id="output3"></div>
+<div class="box" id="output4"></div>
+
+<script>
+
+  var a = 10;
+  var b = 40;
+  let sum = a + b;
+
+  document.getElementById("output").innerHTML = 
+       "<h2>Addition</h2>" +
+       "<p>x =" + a +  "</p>" +
+        "<p>y =" + b +  "</p>" +
+         "<p>Result =" + sum +  "</p>"
+
+</script>
+
+<script>
+    
+    num1 = 30;
+    num2 = 18;
+    let diff = num1 - num2;
+
+    document.getElementById("output2").innerHTML = 
+       "<h2>Subtraction</h2>" +
+       "<p>x =" + num1 +  "</p>" +
+        "<p>y =" + num2 +  "</p>" +
+         "<p>Result =" + diff +  "</p>"
+
+</script>
+
+<script>
+   num1 = 6;
+   num2 = 8;
+   let product = 6 * 8;
+
+   document.getElementById("output3").innerHTML = 
+       "<h2>Multiplication</h2>" +
+       "<p>x =" + num1 +  "</p>" +
+        "<p>y =" + num2 +  "</p>" +
+         "<p>Result =" + product +  "</p>"
+
+</script>
+<script>
+    num1 = 100;
+   num2 = 2;
+   let quotient = 100 / 2;
+
+   document.getElementById("output4").innerHTML = 
+       "<h2>Division</h2>" +
+       "<p>x =" + num1 +  "</p>" +
+        "<p>y =" + num2 +  "</p>" +
+         "<p>Result =" + quotient +  "</p>"
+
+</script>
+</script>
+
+
+</body>
